@@ -1,6 +1,6 @@
 # AxK FS
 
-Supposedly the fs is based on sysex blobs + wav files with a custom naming scheme.
+This page describes an ongoing effort to reverse engineer the filesystem of the Yamaha AxK series. Supposedly the fs is based on sysex blobs + wav files with a custom naming scheme.
 
 ## Test images / test files documentation
 
